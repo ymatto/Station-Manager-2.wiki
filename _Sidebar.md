@@ -1,3 +1,0 @@
-* Home
-* Configuring
-* Blah blah

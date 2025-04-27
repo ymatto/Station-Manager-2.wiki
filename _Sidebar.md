@@ -1,3 +1,6 @@
 * [Introduction](https://github.com/ymatto/Station-Manager-2/wiki)
 * [Running SM2 with Docker](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker)
 * [Configuring Your SM2 Station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station)
+* [Configuring Icecast for Broadcast](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Icecast-for-Broadcast)
+* [Using the TTS Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-the-TTS-Server)
+* [Using SM2's Telnet Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-SM2's-Telnet-Server)

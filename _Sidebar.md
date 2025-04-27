@@ -1,4 +1,4 @@
-[Introduction](https://github.com/ymatto/Station-Manager-2/wiki)
+# [Introduction](https://github.com/ymatto/Station-Manager-2/wiki)
 
 ***
 

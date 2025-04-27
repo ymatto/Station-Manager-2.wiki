@@ -8,3 +8,5 @@
 * [Using SM2's Telnet Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-SM2's-Telnet-Server)
 ***
 * [Development Roadmap](https://github.com/ymatto/Station-Manager-2/wiki/Development-Roadmap)
+***
+[Station Manager 2 Homepage](https://stationmanager.tech)

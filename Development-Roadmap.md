@@ -1,8 +1,6 @@
-# Station Manager 2 Roadmap
-
 Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible additions and improvements for Station Manager, as well as tracking of important changes for the next release.
 
-## Completed for Next Release
+# Completed for Next Release
 
 ### Breaking changes
 (Nothing yet.)
@@ -11,7 +9,7 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 (Nothing yet.)
 
 
-## Roadmap Items
+# Roadmap Items
 
 ### Broadcast/play/source options
 - Check if there are any settings for the randomness applied to playlist playback

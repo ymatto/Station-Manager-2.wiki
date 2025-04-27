@@ -1,5 +1,3 @@
-# Introduction
-
 Station Manager is designed to let you act as the owner of a netradio station that runs like a traditional AM/FM broadcast station. You define the shows that will run on your station, the playlist of music those shows will play, "who" will DJ those shows, and the schedule of shows 24/7.
 
 Station Manager expects you to configure your netradio station via 3 json files:
@@ -13,7 +11,7 @@ The included example config files set up a netradio station from the included pa
 
 Here is a breakdown of the available parameters in the json config files.
 
-# Station Config
+## Station Config
 
 The station config is a JSON dictionary with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
 
@@ -47,7 +45,7 @@ The station config is a JSON dictionary with the following possible keys. Keys w
 
 
 
-# Show Config
+## Show Config
 
 The show config is a JSON dictionary containing a list of dictionary keys for each show.
 
@@ -66,7 +64,7 @@ Each show dictionary in turn is defined by this list of keys. Keys with default 
 | shuffle_mode          | String | `songs` | Method of shuffling songs within the playlist folder (currently only `songs` is supported)
 
 
-# Show Schedule
+## Show Schedule
 
 The show schedule is a JSON array of show schedule entries. Each entry is a definition of a 24-hour day of programming, and can specify how that day is filled with shows, and when this particular profile of programming day is used (for example "on Mondays, Wednesdays, and Fridays").
 

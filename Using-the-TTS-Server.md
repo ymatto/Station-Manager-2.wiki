@@ -7,7 +7,7 @@ SM2's included TTS_server Ruby script gives your DJs an automatic "Text To Speec
 > [!NOTE]
 > Use of the TTS_server is not required to use Station Manager. You can skip voice announcements altogether, or you can pre-record announcements however you wish and directly configure those files to be played in your station and show configs.
 
-You can find 
+You can find a little more background on the script itself in the README in the TTS_server folder.
 
 # Configuration
 

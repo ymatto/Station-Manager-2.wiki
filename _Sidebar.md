@@ -2,9 +2,11 @@
 
 ***
 
-### Installing SM2 (coming soon)
+### Installing SM2 *(coming soon)*
 
 ### [Running SM2 with Docker](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker)
+
+### Running SM2 with Liquidsoap *(coming soon)*
 
 ### [Configuring Your SM2 Station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station)
 

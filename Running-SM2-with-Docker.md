@@ -9,13 +9,19 @@ You'll also find a set of example json configuration file for Station Manager, a
 To start up a station, you'll run the docker compose **within the station's folder** (like `example/`).
 
 For normal production deployment, this command will use the default `docker-compose.yml` and run the station in the background:
-`docker compose up -d`
+```console
+docker compose up -d
+```
 
 For debugging, this command will do a single run in the foreground:
-`docker compose up --abort-on-container-exit`
+```console
+docker compose up --abort-on-container-exit
+```
 
 Or if you want to create an alternative docker compose file for testing, you can use this:
-`docker compose -f test-docker-compose.yml up --abort-on-container-exit`
+```console
+docker compose -f test-docker-compose.yml up --abort-on-container-exit
+```
 
 The included Text-To-Speech `TTS_server.rb` script can also be optionally used to enable automated voice synthesis for your station's DJ. This script must be run separately from the core docker compose setup. To use the default config (which is used for voice announcements in the example staation), run `TTS_server.rb` within its folder.
 

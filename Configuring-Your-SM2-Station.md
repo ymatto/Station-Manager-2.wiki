@@ -1,6 +1,7 @@
 Station Manager is designed to let you act as the owner of a netradio station that runs like a traditional AM/FM broadcast station. You define the shows that will run on your station, the playlist of music those shows will play, "who" will DJ those shows, and the schedule of shows 24/7.
 
-Station Manager expects you to configure your netradio station via 3 json files:
+You will create your own netradio station by creating its own folder to hold your folders of music playlists. You may want to copy the `example/` folder as a template. You'll see that this folder contains 3 JSON configuration filesthat SM2 expects to find:
+
 - `stationconfig.json` - The **station config** defines global parameters for the station and its icecast broadcast.
 - `showconfig.json` - The **show config** defines parameters for each show your station will play.
 - `showschedule.json` - The **show schedule** defines the schedule on which the various shows will play.
@@ -76,3 +77,9 @@ Each show schedule entry is itself a dictionary with the following keys:
 | days        | Arra of Strings | **REQUIRED** (for `daysofweek`) | For `type` of `daysofweek`, the days of the week on which this show schedule entry applies, eg. `["Monday", "Wednesday", "Friday"]`
 | show_hours  | Array of Numbers | **REQUIRED** | The hours of the day at which shows should change, eg. `[6, 12, 20]` would indicate that there should be a show change at 6am, noon, and 8pm. If `0` isn't specified, whatever show was playing at the end of the previous day will continue playing until the first indicated time.
 | show_names  | Array of Strings | **REQUIRED** | The names of the shows (by their key name in the show config) that should start at the times indicated in `show_hours`. **This array must be of the same length as `show_hours`**, with each time corresponding to each show name here.
+
+## Conclusion
+
+This should give you the flexibility you need to define your own netradio stations.
+
+The only thing left is making sure that your [Icecast configuration](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Icecast-for-Broadcast) is correct for your preferences.

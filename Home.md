@@ -2,7 +2,4 @@
 
 The main logic of Station Manager 2 is the `StationManager2.liq` Liquidsoap script file, which runs your playlist-based shows and expects to output to an Icecast server for broadcast to the world.
 
-
-
-> [!NOTE]
-> Station Manager 2 is currently designed to work with **Liquidsoap v2.3.0** and **Icecast v2.4.4**
+Ready to give it a try? Start with [Installing SM2](https://github.com/ymatto/Station-Manager-2/wiki/Installing-SM2).

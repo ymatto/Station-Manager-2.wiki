@@ -23,7 +23,7 @@ Or if you want to create an alternative docker compose file for testing, you can
 docker compose -f test-docker-compose.yml up --abort-on-container-exit
 ```
 
-The included Text-To-Speech `TTS_server.rb` script can also be optionally used to enable automated voice synthesis for your station's DJ. This script must be run separately from the core docker compose setup. To use the default config (which is used for voice announcements in the example staation), run `TTS_server.rb` within its folder.
+The included Text-To-Speech `TTS_server.rb` script can also be optionally used to enable automated voice synthesis for your station's DJ. This script must be run separately from the core docker compose setup. To use the default config (which is used for voice announcements in the example staation), run `TTS_server.rb` within its folder. ([Read more about the TTS Server here.](https://github.com/ymatto/Station-Manager-2/wiki/Using-TTS-Server))
 
 **That's it - you're up and running!**
 
@@ -31,4 +31,4 @@ To listen, using the default example configuration, point your netradio player a
 
 Or you can pull up the Icecast broadcast status page at [http://localhost:8000/status](http://localhost:8000/status) to see stats, get playlist links, etc.
 
-Keep reading to learn how to configure your own netradio station from scratch.
+Now that you've got your radio station equivalent of "hello world" (or maybe "[good mooooorning, vietnam](https://www.youtube.com/watch?v=khZq6JKVnlk)"), you can move on to [configuring your SM2 station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station).

@@ -5,3 +5,7 @@
 The main logic of Station Manager 2 is a Liquidsoap script file, which reads your configuration, runs your playlist-based shows, and expects to output to an Icecast server for broadcast to the world. SM2 includes a Docker configuration to make it easy to spin up and maintain this full full netradio system.
 
 Ready to give it a try? Start with [Installing SM2](https://github.com/ymatto/Station-Manager-2/wiki/Installing-SM2).
+
+* * *
+
+Want a little more background about Station Manager 2? See the [Station Manager homepage](https://stationmanager.tech).

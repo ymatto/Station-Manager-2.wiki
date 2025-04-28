@@ -2,7 +2,7 @@
 
 ***
 
-### Installing SM2 *(coming soon)*
+### [Installing SM2](https://github.com/ymatto/Station-Manager-2/wiki/Installing-SM2)
 
 ### [Running SM2 with Docker](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker)
 

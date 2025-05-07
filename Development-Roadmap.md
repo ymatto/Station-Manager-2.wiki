@@ -17,9 +17,11 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
   - "day-of-year?" for holidays and other special programming?
 - Allow shows to ensure certain classes of songs play within in an hour
   - Things like "new music" or "5-star tracks" that you want to play with special frequency
+  - Also options for rules like "don't play the same artist twice in a row", or rules for genre use within a playlist
   - Use folders for different sub-sortings but associated to one show?
   - Flags for how specials get mixed in... one-by-one periodically? Special new music hours?
   - Requires running a show based on a queue rather than a playlist???
+  - Look into check_next option on the playlist - wouldn't require separate folders and allows for more flexible rules, just a function that implements the ruleset (although can't do ratings-based rules if you're using iTunes/Music ratings that aren't in metadata)
 - Add configurable live input using a harbor
 - Look into HLS as an alternative to Icecast
 - Interface to YouTube streaming?

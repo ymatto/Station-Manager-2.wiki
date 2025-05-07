@@ -22,6 +22,7 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
   - Flags for how specials get mixed in... one-by-one periodically? Special new music hours?
   - Requires running a show based on a queue rather than a playlist???
   - Look into check_next option on the playlist - wouldn't require separate folders and allows for more flexible rules, just a function that implements the ruleset (although can't do ratings-based rules if you're using iTunes/Music ratings that aren't in metadata)
+  - Related... see if iTunes export script can write star ratings into exported files (this script isn't open-sourced currently, but maybe I'll do so)
 - Add configurable live input using a harbor
 - Look into HLS as an alternative to Icecast
 - Interface to YouTube streaming?

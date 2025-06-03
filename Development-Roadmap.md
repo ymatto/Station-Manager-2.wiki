@@ -1,13 +1,19 @@
 Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible additions and improvements for Station Manager, as well as tracking of important changes for the next release.
 
-# Completed for Next Release
+# In Work for Next Release
 
 ### Breaking changes
 (Nothing yet.)
 
 ### Additions and improvements
-(Nothing yet.)
-
+- "Specials"
+  - Define special types of tracks based on ID3 tags, like "rating greater than 80" or "added in the last 30 days"
+  - Define requirements for specials to play with a certain frequency per hour
+- Applescript for iTunes to automatically write iTunes-specific metadata to ID3 tags that can be used for "specials"
+- Rules to prevent repeats, eg...
+  - don't play the same artist within the same hour
+  - don't play the same track within the same day
+  - don't play tracks from the same album back to back
 
 # Roadmap Items
 
@@ -15,14 +21,6 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 - Check if there are any settings for the randomness applied to playlist playback
 - Implement other schedule day types
   - "day-of-year?" for holidays and other special programming?
-- Allow shows to ensure certain classes of songs play within in an hour
-  - Things like "new music" or "5-star tracks" that you want to play with special frequency
-  - Also options for rules like "don't play the same artist twice in a row", or rules for genre use within a playlist
-  - Use folders for different sub-sortings but associated to one show?
-  - Flags for how specials get mixed in... one-by-one periodically? Special new music hours?
-  - Requires running a show based on a queue rather than a playlist???
-  - Look into check_next option on the playlist - wouldn't require separate folders and allows for more flexible rules, just a function that implements the ruleset (although can't do ratings-based rules if you're using iTunes/Music ratings that aren't in metadata)
-  - Related... see if iTunes export script can write star ratings into exported files (this script isn't open-sourced currently, but maybe I'll do so)
 - Add configurable live input using a harbor
 - Look into HLS as an alternative to Icecast
 - Interface to YouTube streaming?
@@ -39,6 +37,7 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 - Figure out how to hook an iPhone app or private webpage up to server commands for admin
 
 ### Configuration and logging
+- Change format of **showconfig.json** to use an array (of shows) rather than a dictionary, with the show name just an attribute, not a key
 - Implement live config file reloading (with manual command, and ideally file-checking?)
 - Make log formatting more consistent, and clear on the source.
   - Maybe do indenting based on how "deep" the error is coming from?

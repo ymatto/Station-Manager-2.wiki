@@ -1,20 +1,62 @@
 Station Manager is designed to let you act as the owner of a netradio station that runs like a traditional AM/FM broadcast station. You define the shows that will run on your station, the playlist of music those shows will play, "who" will DJ those shows, and the schedule of shows 24/7.
 
-You will create your own netradio station by creating its own folder to hold your folders of music playlists. You may want to copy the `example/` folder as a template. You'll see that this folder contains 3 JSON configuration files that SM2 expects to find:
+You create your own netradio station by creating its own folder to hold your folders of music playlists. You may want to copy the `example/` folder as a template. You'll see that this folder contains a number of files and folders that are configured for quickly [getting up and running with an example station](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker).
+
+Here's a breakdown of the contents of that folder, and then we'll split out the usage of each one in their own sections.
+
+## Breakdown of Station Folder
+
+Station Manager is quite flexible in how it is configured, but the easiest way to understand configuration is to start with the files and folders in the example station, which use use default names and paths. Here's what you'll find:
+
+`docker-compose.yml` is the configuration file for Docker-based operation. It defines the right Liquidsoap and Icecast docker containers to use with SM2, configures shared ports for Icecast broadcast and Station Manager's telenet server, and configures shared volumes that Station Manager will need to work.
+
+`icecast.xml` is the configuration file for the broadcast Icecast server that your listeners will connect to.
+
+Three JSON configuration files are required by SM2 to run a station:
 
 - `stationconfig.json` - The **station config** defines global parameters for the station and its icecast broadcast.
 - `showconfig.json` - The **show config** defines parameters for each show your station will play.
 - `showschedule.json` - The **show schedule** defines the schedule on which the various shows will play.
 
-Different filenames can be used for all three files, letting you do things like configure multiple netradio stations in the same folder and run them with different instances of Station Manager. The filenames above are the defaults Station Manager will look for, but a different **station config** file can be specified as an argument to Station Manager, and that config file can in turn specify paths for **show config** and **show schedule**.
+Three other JSON configuration files are **optional** to set up additional filtering options (omitting them simply disables filtering):
 
-The included example config files set up a netradio station from the included pair of folders of music in the `music/` folder, and are a good place to start in customizing your own netradion station.
+- `station_specials.json` - The **specials** defines special categories that tracks may meet
+- `station_specials_reqs.json` - The **specials requirements** defines requirements for how often special tracks should play
+- `station_nonrepetition_reqs.json` - The **non-repetition requirements** defines rules to avoid repeating similar tracks too often
 
-Here is a breakdown of the available parameters in the json config files.
+**NOTE:** Different filenames can be used for all of the JSON config files above, letting you do things like configure multiple netradio stations in the same folder and run them with different instances of Station Manager. The filenames above are the defaults Station Manager will look for, but a different **station config** file can be specified as an argument to Station Manager, and that config file can in turn specify paths for other JSON configuration files.
 
-## Station Config
+The `music/` folder contains a set of example playlist folders with a few free-to-use mp3s, which are used by the default configuration files above. Your music doesn't have to be in this location; you can configure a different location in the **station config**.
 
-The station config is a JSON dictionary with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
+The `log/` folder is the default location for a variety of station logs. Again, this location can be changed in the **station config**.
+
+The `testfiles_archive/` is just a dumping ground for files used during development. You can probably ignore it.
+
+## Docker Compose YAML (Required)
+
+The docker compose file (`docker-compose.yml` by default) is a YAML file that handles bringing up Liquidsoap and Icecast and sets up the general operating environment for your station. It should be fairly self-explanatory for Docker users, but if you are setting up an SM2 station for the first time outside the example folder, there are a few things you **must update**.
+
+Under the `sm2:` service's `volumes:`, you must update the path to where your Station-Manager-2 repo is located. It is the value before the colon, so you might change the default `../:/sm2` to something like `~/git/Station-Manager-2/:/sm2`.
+
+Under the `sm2:` service's `environment:`, you will likely want to change the timezone that your station uses. This affects the interpretation of the show schedule's times, as well as the times you see in logs. So for example you might change the default `Etc/UTC` to something like `TZ=US/Central`
+
+**NOTE:** If you want to create multiple stations broadcasting simultaneously, this is easily done by adding them as additional services. The `sm2:` section is one such service, which you can copy and modify, probably changing the main station config file path specified in the `command:` and changing the `ports:` which give access to SM2's telnet server (port must be specified in the **station config** file).
+
+
+## Icecast XML (Required)
+
+This is a standard Icecast configuration file. Most of the defaults are likely fine as a starting point, but there are a few things you **must update**.
+
+Most importantly, you **must** change the source/relay-password and admin-password. Generate a pair of strong randomized passwords, and fill one in in place of `icecast_secret` and the other in place of `admin_secret`. The first of these will need to be entered for the `icecast_password` in your **station config** JSON file. The second you can keep if you want to connect to Icecast's admin page.
+
+You likely will want to change the hostname from `localhost` to the host where users will connect to your station, such as `mysupergroovynetradio.fm`
+
+Under `<!-- Test station -->` you'll find an alias that you likely will want to change. The `destination` (example is `/sm2_test.mp3`) is the path of your broadcast that is specified in your station config's `icecast_mount`. The `source` (example is `/sm2_test`) that provides a simplified URL that may improve handling in some media players. You can add additional aliases here if you want to have multiple stations broadcasting through your Icecast server.
+
+
+## Station Config JSON (Required)
+
+The **station config** (`stationconfig.json` by default) is a JSON dictionary with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
@@ -46,9 +88,9 @@ The station config is a JSON dictionary with the following possible keys. Keys w
 
 
 
-## Show Config
+## Show Config JSON (Required)
 
-The show config is a JSON dictionary containing a list of dictionary keys for each show.
+The **show config** (`showconfig.json` by default) is a JSON dictionary containing a list of dictionary keys for each show.
 
 Create a dictionary for each show and name it with the key you will use to refer to each show in the show schedule (for example `Hiphop`).
 
@@ -65,9 +107,9 @@ Each show dictionary in turn is defined by this list of keys. Keys with default 
 | shuffle_mode          | String | `songs` | Method of shuffling songs within the playlist folder (currently only `songs` is supported)
 
 
-## Show Schedule
+## Show Schedule JSON (Required)
 
-The show schedule is a JSON array of show schedule entries. Each entry is a definition of a 24-hour day of programming, and can specify how that day is filled with shows, and when this particular profile of programming day is used (for example "on Mondays, Wednesdays, and Fridays").
+The **show schedule** (`showschedule.json` by default) is a JSON array of show schedule entries. Each entry is a definition of a 24-hour day of programming, and can specify how that day is filled with shows, and when this particular profile of programming day is used (for example "on Mondays, Wednesdays, and Fridays").
 
 Each show schedule entry is itself a dictionary with the following keys:
 

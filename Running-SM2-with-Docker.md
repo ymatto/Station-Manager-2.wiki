@@ -1,6 +1,6 @@
 While Station Manager 2 can be configured for use with locally-installed Liquidsoap and Icecast, the easiest and best way to use Station Manager is with Docker so it can rely on known-good and cross-platform access to Liquidsoap and Icecast.
 
-### Running the Example Station
+## Running the Example Station
 
 To create a station in Station Manager 2, you will put all of your configuration folders in their own folder along with a docker compose file that will handle the rest. This repo includes an `example/` folder containing a simple and fully-configured example netradio station that you can start up with a single docker command. Let's run that station first to see how it feels.
 
@@ -20,7 +20,7 @@ You should start seeing SM2 logs in your terminal. To listen, using the default 
 
 Ctrl-C to kill the entire configuration.
 
-### Running Your Own Station
+## Running Your Own Station
 
 When you're ready to create your own netradio station, you'll put a set of configuration files in a folder of your choosing and run the docker compose there.
 
@@ -43,7 +43,7 @@ Once things are all set up and you're ready for normal production deployment, th
 docker compose up -d
 ```
 
-### Running the TTS Server
+## Running the TTS Server
 
 SM2 also includes an optional `TTS_server.rb` script in the `TTS_server` folder to enable automated voice synthesis for your station's DJ. This script must be run separately from the core docker compose setup. To use the default config (which is used for voice announcements in the example station), just run `TTS_server.rb` within its folder.
 
@@ -54,11 +54,11 @@ SM2 also includes an optional `TTS_server.rb` script in the `TTS_server` folder 
 ([Read more about the TTS Server here.](https://github.com/ymatto/Station-Manager-2/wiki/Using-TTS-Server))
 
 
-### Monitoring Your Station
+## Monitoring Your Station
 
 You can pull up the Icecast broadcast status page at [http://localhost:8000/status](http://localhost:8000/status) to see stats, get playlist links, etc.
 
 
-### Next Steps
+## Next Steps
 
 Now that you've got your radio station equivalent of "hello world" (or maybe "[good mooooorning, vietnam](https://www.youtube.com/watch?v=khZq6JKVnlk)"), you can move on to [configuring your SM2 station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station).

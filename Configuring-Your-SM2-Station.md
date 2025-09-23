@@ -56,7 +56,7 @@ Under `<!-- Test station -->` you'll find an alias that you likely will want to 
 
 ## Station Config JSON (Required)
 
-The **station config** (`stationconfig.json` by default) is a JSON dictionary with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
+The **station config** (`stationconfig.json` by default) is a JSON object with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
@@ -90,11 +90,11 @@ The **station config** (`stationconfig.json` by default) is a JSON dictionary wi
 
 ## Show Config JSON (Required)
 
-The **show config** (`showconfig.json` by default) is a JSON dictionary containing a list of dictionary keys for each show.
+The **show config** (`showconfig.json` by default) is a JSON object containing a list of keys for each show.
 
-Create a dictionary for each show and name it with the key you will use to refer to each show in the show schedule (for example `Hiphop`).
+Create an object for each show and name it with the key you will use to refer to each show in the show schedule (for example `Hiphop`).
 
-Each show dictionary in turn is defined by this list of keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a show.
+Each show object in turn is defined by this list of keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a show.
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
@@ -111,7 +111,7 @@ Each show dictionary in turn is defined by this list of keys. Keys with default 
 
 The **show schedule** (`showschedule.json` by default) is a JSON array of show schedule entries. Each entry is a definition of a 24-hour day of programming, and can specify how that day is filled with shows, and when this particular profile of programming day is used (for example "on Mondays, Wednesdays, and Fridays").
 
-Each show schedule entry is itself a dictionary with the following keys:
+Each show schedule entry is itself a object with the following keys:
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
@@ -119,6 +119,48 @@ Each show schedule entry is itself a dictionary with the following keys:
 | days        | Arra of Strings | **REQUIRED** (for `daysofweek`) | For `type` of `daysofweek`, the days of the week on which this show schedule entry applies, eg. `["Monday", "Wednesday", "Friday"]`
 | show_hours  | Array of Numbers | **REQUIRED** | The hours of the day at which shows should change, eg. `[6, 12, 20]` would indicate that there should be a show change at 6am, noon, and 8pm. If `0` isn't specified, whatever show was playing at the end of the previous day will continue playing until the first indicated time.
 | show_names  | Array of Strings | **REQUIRED** | The names of the shows (by their key name in the show config) that should start at the times indicated in `show_hours`. **This array must be of the same length as `show_hours`**, with each time corresponding to each show name here.
+
+## Specials JSON (Optional)
+
+The **specials** file (`station_specials.json` by default) is a JSON array of objects, each of which defines a special category that tracks may meet. Whenever a track plays, SM2 will see if that track matches any (or multiple) of these special definitions. On its own, this just provides a little analytical information in your logs, but it mostly becomes useful when used with the **specials requirements** later. If the specials file is missing, SM2 will not categorize tracks.
+
+Each special object has the following keys:
+
+| Key | Type | Default | Description
+| :--- | :---: | :---: | :------------------------
+| name        | String | **REQUIRED** | The special's identifier used in logs and in the **specials requirements**
+| rules       | Array  | **REQUIRED** | One or more rules objects, defined below
+
+If multiple `rules` are specified for a special, **all** of them must be met for the track to meet the special.
+
+Each of the `rules` objects has the following keys:
+
+| Key | Type | Default | Description
+| :--- | :---: | :---: | :------------------------
+| tag         | String | **REQUIRED** | An ID3 tag on the track to be matched, e.g. `artist` or `year`
+| filter      | String | **REQUIRED** | One of a fixed list of supported filter types, listed below
+| value       | String | **REQUIRED** | The value to use with the tag and filter, e.g. "10" used with "year" and "is year in the last years" to match tracks release in the last 10 years
+
+Supported `filter` types:
+- "is number equal to"
+- "is number no less than"
+- "is number no more than"
+- "is string"
+- "is string that includes"
+- "is timestamp in the last seconds"  *(tag must be in unix time)*
+- "is year in the last years"  *(tag must be YYYY format)*
+- "is date in the last days"  *(tag must be YYYY-MM-DD format)*
+
+
+## Specials Requirements JSON (Optional)
+
+...
+
+## Non-repetition Requirements JSON (Optional)
+
+...
+
+
 
 ## Conclusion
 

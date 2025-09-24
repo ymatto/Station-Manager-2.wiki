@@ -1,4 +1,7 @@
-The **station config**, **show config**, and **schedule config** JSON files work together to define the basic parameters of your netradio station.
+The **station config**, **show config**, and **schedule config** JSON files work together to define the basic parameters of your netradio station. With them, you define things like how your station will broadcast via Icecast, what shows will play (from your playlist folders), and what your schedule of shows across the day and week will be. It even lets you set up custom announcements to play when shows start and end, and at each hour.
+
+The example files in the `example` folder should give you a good start for a fully-configured station. Read on below for a full definition of all of the parameters you can set.
+
 
 ## Station Config JSON
 

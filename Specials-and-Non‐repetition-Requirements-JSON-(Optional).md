@@ -34,6 +34,9 @@ Some good ID3 tagging tools include:
 - [MP3TAG](https://www.mp3tag.de/en/) is a truly excellent and powerful GUI tool for viewing and setting ID3 tags, individually or in bulk. Its settings allow you to configure custom tags with their own "field" name (which uses ID3 TXXX frames).
 - [Station Manager's `extras` folder](https://github.com/ymatto/Station-Manager-2/tree/main/extras) contains a couple of scripts that may help with some automated tagging. An Applescript exports tracks from Apple Music playlists and applies common Music tags as real ID3 tags. A shell script shows how to use eyeD3 to, for example, apply unix file modified times as ID3 tags.
 
+> [!NOTE]
+> **ID3's standard "year" and "date" tags often cause confusion**. By the current spec, "date" is supposed to be a MMYY and "year" a YYYY. Practically speaking, a large number of existing mp3 files have for a long time used "date" (as a YYYY) to capture the year the track was released (which is what "year" is *supposed* to be for now). The result is that most mp3 management apps treat "date" and "year" as the *same thing* (usually calling it "year") and are highly inconsistent about which (or both) they write to. SM2 is as inclusive as possible, trying to get a YYYY from both fields when either "date" or "year" is specified in a special, but defaulting to the one actually specified if there is any disagreement. **Using "year" in your specials is suggested**, even if you have many files that only have a "date" field set.
+
 Okay, with that out of the way, let's look at the JSON files for setting up your station's filtering.
 
 ## Specials JSON

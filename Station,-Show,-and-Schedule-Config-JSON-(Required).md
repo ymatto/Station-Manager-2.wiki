@@ -65,3 +65,7 @@ Each show schedule entry is itself a object with the following keys:
 | days        | Arra of Strings | **REQUIRED** (for `daysofweek`) | For `type` of `daysofweek`, the days of the week on which this show schedule entry applies, eg. `["Monday", "Wednesday", "Friday"]`
 | show_hours  | Array of Numbers | **REQUIRED** | The hours of the day at which shows should change, eg. `[6, 12, 20]` would indicate that there should be a show change at 6am, noon, and 8pm. If `0` isn't specified, whatever show was playing at the end of the previous day will continue playing until the first indicated time.
 | show_names  | Array of Strings | **REQUIRED** | The names of the shows (by their key name in the show config) that should start at the times indicated in `show_hours`. **This array must be of the same length as `show_hours`**, with each time corresponding to each show name here.
+
+## Next Step
+
+Once you've set up your station's Docker Compose YAML, Icecast XML, and these JSON files you should be ready to [run your station](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker#running-your-own-station). But if you want to further tune your shows, you might want to dig into the [Specials and Non-repetition JSON files](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional)).

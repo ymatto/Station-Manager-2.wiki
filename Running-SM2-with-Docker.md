@@ -24,9 +24,9 @@ Ctrl-C to kill the entire configuration.
 
 When you're ready to create your own netradio station, you'll put a set of configuration files in a folder of your choosing and run the docker compose there.
 
-Probably the easiest starting point is to just copy the `example/` folder someplace convenient outside of the Station-Manager-2 repo folder (perhaps your own github repo to back up and version control your own station's configuration). That done, see [Configuring Your SM2 Station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station) to learn how to modify the configuration files to suit.
+Probably the easiest starting point is to just copy the `example/` folder someplace convenient outside of the `Station-Manager-2` repo folder (perhaps your own github repo to back up and version control your own station's configuration). That done, see [Configuring Your SM2 Station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station) to learn how to modify the configuration files to suit.
 
-To start up your station, you'll run the docker compose **within the station's folder**, not the Station-Manager-2 folder. But first you will need to [configure some files in the station folder](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station) for your station. Once that's all set up though, running is just a matter of simple Docker commands.
+To start up your station, you'll run the docker compose **within the station's folder**, *not* the `Station-Manager-2` folder. But first you will need to [configure some files in the station folder](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station) for your station. Once that's all set up though, running is just a matter of simple Docker commands.
 
 When you're first getting things set up, or for debugging, the command mentioned above will do a single run of the station in the foreground so you can see the results in your terminal and easily kill it. Here it is again.
 ```console

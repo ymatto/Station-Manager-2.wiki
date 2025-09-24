@@ -34,6 +34,7 @@ Some good ID3 tagging tools include:
 - [MP3TAG](https://www.mp3tag.de/en/) is a truly excellent and powerful GUI tool for viewing and setting ID3 tags, individually or in bulk. Its settings allow you to configure custom tags with their own "field" name (which uses ID3 TXXX frames).
 - [Station Manager's `extras` folder](https://github.com/ymatto/Station-Manager-2/tree/main/extras) contains a couple of scripts that may help with some automated tagging. An Applescript exports tracks from Apple Music playlists and applies common Music tags as real ID3 tags. A shell script shows how to use eyeD3 to, for example, apply unix file modified times as ID3 tags.
 
+Okay, with that out of the way, let's look at the JSON files for setting up your station's filtering.
 
 ## Specials JSON
 

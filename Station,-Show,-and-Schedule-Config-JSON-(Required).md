@@ -1,6 +1,6 @@
 The **station config**, **show config**, and **schedule config** JSON files work together to define the basic parameters of your netradio station.
 
-## Station Config JSON (Required)
+## Station Config JSON
 
 The **station config** (`stationconfig.json` by default) is a JSON object with the following possible keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a station.
 
@@ -34,7 +34,7 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 
 
 
-## Show Config JSON (Required)
+## Show Config JSON
 
 The **show config** (`showconfig.json` by default) is a JSON object containing a list of keys for each show.
 
@@ -53,7 +53,7 @@ Each show object in turn is defined by this list of keys. Keys with default valu
 | shuffle_mode          | String | `songs` | Method of shuffling songs within the playlist folder (currently only `songs` is supported)
 
 
-## Show Schedule JSON (Required)
+## Show Schedule JSON
 
 The **show schedule** (`showschedule.json` by default) is a JSON array of show schedule entries. Each entry is a definition of a 24-hour day of programming, and can specify how that day is filled with shows, and when this particular profile of programming day is used (for example "on Mondays, Wednesdays, and Fridays").
 

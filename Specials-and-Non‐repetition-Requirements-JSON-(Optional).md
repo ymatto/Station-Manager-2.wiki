@@ -1,3 +1,39 @@
+Beyond the basic [station configuration JSON](https://github.com/ymatto/Station-Manager-2/wiki/Station,-Show,-and-Schedule-Config-JSON-(Required)), Station Manager optionally lets you provide three additional JSON config files to enable its **playlist filtering features** based on defining "specials" and various "requirements".
+
+In short, these files give you more control over the tracks played by your shows from their playlists rather than lying on pure random selection. They let you give targets to your station's playback like:
+
+- Play at least 2 recently-added tracks per hour
+- Play at least 1 track released before 1999 per hour
+- Play at least 3 top-rated tracks per hour
+- Don't play the same track twice in a row
+- Don't play 2 tracks from the same album within 3 hours of each other
+
+The `example` folder includes example files which you can modify for your own station – or simply omit them from your station's folder if you don't want to use the filtering features.
+
+## A Few Notes on ID3 Tag Metadata
+
+Before we break down usage of the 3 JSON files, some important words about ID3 tag metadata.
+
+**These features all make use of the ID3 tag metadata** on your tracks. Just about any ID3 tag on your tracks can be used to define requirements like the above, so the more metadata that you maintain on your music library the better!
+
+You may even want to **consider adding additional metadata to your tracks** that isn't normally there, so you can use those tags for filtering. There are a variety of ID3 tagging tools that let you apply tags directly to files (see below).
+
+While the [ID3 specification](https://id3.org/id3v2.3.0) has a long list of predefined tags (technically called "frames"), don't feel like you have to use *only* these. ID3 also allows any number of user-defined tags (each called a "TXXX frame") that you can use without worrying about wiping out any pre-existing ID3 metadata – go crazy with custom TXXX tags! Station Manager will read those for filtering just like any other tag, and will interpret numbers (like unix timestamps) correctly. In fact, annoyingly, many media applications (like Apple's Music app) don't put some metadata like ratings or added dates into ID3 tags at all, meaning that you have to put that info into ID3 tags yourself if you want to use that information with Station Manager requirements.
+
+**For example**, maybe you want to be sure to play tracks from the most recent batch that you added to your station. To do that, you might do something like this:
+
+- For your station, define a special that looks for `"just_added"` and match when `"is string"` is `"true"`. Create a requirement to target at least 2 of this special per hour.
+- Whenever you want to add new music, put your batch of new tracks into its own temporary folder
+- Use an ID3 tag tool to apply the custom `"just_added"` tag to all of these files, all set to `"true"`
+- Use the ID3 tag tool to remove the `"just_added"` tag from the existing files in your station's playlist folders
+- Now move the files from the temporary folder into your Station Manager playlist folder(s)
+- *Lather, rinse, repeat!*
+
+Some good ID3 tagging tools include:
+- [eyeD3](https://eyed3.readthedocs.io/en/v0.9.8/) I find to be the best command line tool for reliably and correctly setting ID3 tags. It's available via homebrew.
+- [MP3TAG](https://www.mp3tag.de/en/) is a truly excellent and powerful GUI tool for viewing and setting ID3 tags, individually or in bulk. Its settings allow you to configure custom tags with their own "field" name (which uses ID3 TXXX frames).
+- [Station Manager's `extras` folder](https://github.com/ymatto/Station-Manager-2/tree/main/extras) contains a couple of scripts that may help with some automated tagging. An Applescript exports tracks from Apple Music playlists and applies common Music tags as real ID3 tags. A shell script shows how to use eyeD3 to, for example, apply unix file modified times as ID3 tags.
+
 
 ## Specials JSON
 

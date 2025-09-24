@@ -31,7 +31,7 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 | telnet_server          | Boolean | `false` | If set to `true`, enables a telnet server to send manual commands to the station
 | telnet_server_port     | Number | 1234 | Port where the server listens
 | telnet_server_timeout  | Number | 60 | Seconds that an inactive telnet connection remains alive. Set to a negative number to keep it open indefinitely
-| telnet_server_netmask  | String | "0.0.0.0" | Netmask for allowed telnet server connections
+| telnet_server_netmask  | String | `0.0.0.0` | Netmask for allowed telnet server connections
 | announcements_path     | String | `announcements/` | Path to folder containing pre-recorded announcement audio files that may be referenced by filename
 | tts_announcements_path | String | `/tmp/` | Path to folder where the TTS_server script is configured to write out audio files for use
 

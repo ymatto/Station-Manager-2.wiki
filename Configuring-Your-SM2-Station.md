@@ -1,4 +1,4 @@
-Station Manager is designed to let you act as the owner of a netradio station that runs like a traditional AM/FM broadcast station. You define the shows that will run on your station, the playlist of music those shows will play, "who" will DJ those shows, and the schedule of shows 24/7.
+Station Manager 2 is designed to let you act as the owner of a netradio station that runs like a traditional AM/FM broadcast station. You define the shows that will run on your station, the playlist of music those shows will play, "who" will DJ those shows, and the schedule of shows 24/7.
 
 You create your own netradio station by creating its own folder to hold your folders of music playlists. You may want to copy the `example/` folder as a template. You'll see that this folder contains a number of files and folders that are configured for quickly [getting up and running with an example station](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker).
 

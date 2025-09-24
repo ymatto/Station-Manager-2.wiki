@@ -29,7 +29,7 @@ While the [ID3 specification](https://id3.org/id3v2.3.0) has a long list of pred
 - Now move the files from the temporary folder into your Station Manager playlist folder(s)
 - *Lather, rinse, repeat!*
 
-Some good ID3 tagging tools include:
+**Some good ID3 tagging tools include:**
 - [eyeD3](https://eyed3.readthedocs.io/en/v0.9.8/) I find to be the best command line tool for reliably and correctly setting ID3 tags. It's available via homebrew.
 - [MP3TAG](https://www.mp3tag.de/en/) is a truly excellent and powerful GUI tool for viewing and setting ID3 tags, individually or in bulk. Its settings allow you to configure custom tags with their own "field" name (which uses ID3 TXXX frames).
 - [Station Manager's `extras` folder](https://github.com/ymatto/Station-Manager-2/tree/main/extras) contains a couple of scripts that may help with some automated tagging. An Applescript exports tracks from Apple Music playlists and applies common Music tags as real ID3 tags. A shell script shows how to use eyeD3 to, for example, apply unix file modified times as ID3 tags.

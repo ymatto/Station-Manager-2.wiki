@@ -10,7 +10,7 @@ In short, these files give you more control over the tracks played by your shows
 
 The `example` folder includes example files which you can modify for your own station – or simply omit them from your station's folder if you don't want to use the filtering features.
 
-## A Few Notes on ID3 Tag Metadata
+## A Few Comments on ID3 Tag Metadata
 
 Before we break down usage of the 3 JSON files, some important words about ID3 tag metadata.
 

@@ -14,8 +14,6 @@
 - [Station, Show, and Schedule Config JSON (Required)](https://github.com/ymatto/Station-Manager-2/wiki/Station,-Show,-and-Schedule-Config-JSON-(Required))
 - [Specials and Non-repetition Requirements JSON (Optional)](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional))
 
-### [Configuring Icecast for Broadcast](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Icecast-for-Broadcast)
-
 ### [Using TTS Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-TTS-Server)
 
 ### [Using SM2's Telnet Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-SM2's-Telnet-Server)

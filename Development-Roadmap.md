@@ -6,14 +6,7 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 (Nothing yet.)
 
 ### Additions and improvements
-- "Specials"
-  - Define special types of tracks based on ID3 tags, like "rating greater than 80" or "added in the last 30 days"
-  - Define requirements for specials to play with a certain frequency per hour
-- Applescript for iTunes to automatically write iTunes-specific metadata to ID3 tags that can be used for "specials"
-- Rules to prevent repeats, eg...
-  - don't play the same artist within the same hour
-  - don't play the same track within the same day
-  - don't play tracks from the same album back to back
+- TBD...
 
 # Roadmap Items
 

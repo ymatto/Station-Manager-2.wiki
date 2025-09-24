@@ -1,11 +1,13 @@
 ## Overview
 
-In short, installing Station Manager 2 is just a matter of cloning the repo (or downloading it directly). All that's missing is:
+In short, installing Station Manager 2 is just a matter of cloning the repo (or downloading it directly).
+
+Then, all that's missing to make it work is:
 
 * **Liquidsoap**, the specialized audio/video stream language that the core SM2 scripts use.
 * **Icecast**, what SM2 uses to broadcast your netradio streams to the world.
 
-Using Docker, these two dependencies can be automatically handled without having to install them directly.
+Using Docker, however, these two dependencies can be automatically handled without having to install them directly.
 
 SM2 expects that all of the files that make your netradio stations unique – music playlists, configuration files, etc. – are stored together in their own folder, wherever you want that to be. The SM2 repo includes an `example` folder that provides an example of such a station folder that you can run to see what SM2 can do and refer to as you set up your own station.
 

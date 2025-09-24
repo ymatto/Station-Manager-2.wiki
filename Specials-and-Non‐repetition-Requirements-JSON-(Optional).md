@@ -1,5 +1,5 @@
 
-## Specials JSON (Optional)
+## Specials JSON
 
 The **specials** file (`station_specials.json` by default) is a JSON array of objects, each of which defines a special category that tracks may meet. Whenever a track plays, SM2 will see if that track matches any (or multiple) of these special definitions. On its own, this just provides a little analytical information in your logs, but it mostly becomes useful when used with the **specials requirements** later. If the specials file is missing, SM2 will not categorize tracks.
 
@@ -31,10 +31,10 @@ Supported `filter` types:
 - "is date in the last days"  *(tag must be YYYY-MM-DD format)*
 
 
-## Specials Requirements JSON (Optional)
+## Specials Requirements JSON
 
 ...
 
-## Non-repetition Requirements JSON (Optional)
+## Non-repetition Requirements JSON
 
 ...

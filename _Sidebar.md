@@ -23,4 +23,4 @@
 ### [Development Roadmap](https://github.com/ymatto/Station-Manager-2/wiki/Development-Roadmap)
 
 ***
-### [Station Manager 2 Homepage](https://stationmanager.tech)
+### [Station Manager 2 Homepage](https://stationmanager.tech) ⤴

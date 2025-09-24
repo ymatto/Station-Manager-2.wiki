@@ -17,6 +17,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Consider adding some logging for how often specials play over time
   - Probably on a per-show basis (since different shows have different profiles of ID3 tagging likely)
   - Useful for seeing if you're getting what you want
+  - Just keep some internal refs for play counts, and add a terminal command to get a readout
 - Check if there are any settings for the randomness applied to playlist playback
 - Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
   - Keep a separate list of specials_req_overdue_states (like current specials_req_priority_states) and if ay of those are set, match against that rather than the regular (low priority) list

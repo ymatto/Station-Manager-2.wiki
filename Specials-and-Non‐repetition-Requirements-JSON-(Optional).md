@@ -14,7 +14,7 @@ The `example` folder includes example files which you can modify for your own st
 
 Before we break down usage of the 3 JSON files, some important words about ID3 tag metadata.
 
-**These features all make use of the ID3 tag metadata** on your tracks. Just about any ID3 tag on your tracks can be used to define requirements like the above, so the more metadata that you maintain on your music library the better!
+**SM2's filtering features all make use of the ID3 tag metadata** on your tracks. Just about any ID3 tag on your tracks can be used to define requirements like the above, so the more metadata that you maintain on your music library the better!
 
 You may even want to **consider adding additional metadata to your tracks** that isn't normally there, so you can use those tags for filtering. There are a variety of ID3 tagging tools that let you apply tags directly to files (see below).
 

@@ -1,4 +1,4 @@
-SM2's included TTS_server Ruby script gives your DJs an automatic "Text To Speech" voice, making announcements on-air in a voice you choose – even when running SM2 using dockerized Liquidsoap. In most cases you can just run the script, configure your SM2 station to use TTS announcements, and you're good to go.
+SM2's included `TTS_server` Ruby script gives your DJs an automatic "Text To Speech" voice, making announcements on-air in a voice you choose – even when running SM2 using dockerized Liquidsoap. In most cases you can just run the script, configure your SM2 station to use TTS announcements, and you're good to go.
 
 **Currently TTS_server only runs on a MacOS host**, using the Mac's built-in "say" command. However, it should be easy to modify the script to add your own TTS hanlder to the script for whatever TTS utility and host OS is most convenient for you. Essentially the script takes a request for speech from Station Manager and it must generate an audio file that it provides the path for back to Station Manager to play.
 

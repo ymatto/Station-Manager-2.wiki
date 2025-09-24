@@ -59,6 +59,6 @@ SM2 also includes an optional `TTS_server.rb` script in the `TTS_server` folder 
 You can pull up the Icecast broadcast status page at [http://localhost:8000/status](http://localhost:8000/status) to see stats, get playlist links, etc.
 
 
-## Next Steps
+## Next Step
 
 Now that you've got your radio station equivalent of "hello world" (or maybe "[good mooooorning, vietnam](https://www.youtube.com/watch?v=khZq6JKVnlk)"), you can move on to [configuring your SM2 station](https://github.com/ymatto/Station-Manager-2/wiki/Configuring-Your-SM2-Station).

@@ -1,4 +1,4 @@
-Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible additions and improvements for Station Manager, as well as tracking of important changes for the next release.
+Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possible additions and improvements for Station Manager, as well as tracking of important changes for the next release.
 
 # In Work for Next Release
 
@@ -11,7 +11,19 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 # Roadmap Items
 
 ### Broadcast/play/source options
+- Offer specials and nonrepetition requirements on a per-show basis
+  - Probably with the show definition optionally specifying its own JSON files for each if we want to override the station-level requirements
+- Add `try_show_end` and `try_show_start` requirement options (much like the existing `try_top_of_hour`)
+- Consider adding some logging for how often specials play over time
+  - Probably on a per-show basis (since different shows have different profiles of ID3 tagging likely)
+  - Useful for seeing if you're getting what you want
 - Check if there are any settings for the randomness applied to playlist playback
+- Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
+  - Keep a separate list of specials_req_overdue_states (like current specials_req_priority_states) and if ay of those are set, match against that rather than the regular (low priority) list
+- Actions feature
+  - Basically allow specification of "do X whenever a track *like this* comes up"
+  - A common "do" might be a "say" or maybe even a rewind
+  - The "like this" would just be a special type
 - Implement other schedule day types
   - "day-of-year?" for holidays and other special programming?
 - Add configurable live input using a harbor
@@ -52,7 +64,7 @@ Below is an unsorted, unfiltered, mostly-for-my-benefit listing of possible addi
 - Consider replacing a bunch of separate refs about a show with a single show ref with "methods"
   - LS book page 66
 - Make autoDJ and its showschedule.json modular - station can be run with external logic without it
-  - Use %ifdef to make autoDJ optional... I think?
+  - Use %ifdef to make autoDJ optional?
 - Some of the regular checking might be simpler using `thread.when`
   - LS book page 76
 - Look into automatic level-setting (the LS book claims it's possible?)

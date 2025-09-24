@@ -68,4 +68,6 @@ Each show schedule entry is itself a object with the following keys:
 
 ## Next Step
 
-Once you've set up your station's Docker Compose YAML, Icecast XML, and these JSON files you should be ready to [run your station](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker#running-your-own-station). But if you want to further tune your shows, you might want to dig into the [Specials and Non-repetition JSON files](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional)).
+Once you've set up your station's Docker Compose YAML, Icecast XML, and these JSON files you should be ready to [run your station](https://github.com/ymatto/Station-Manager-2/wiki/Running-SM2-with-Docker#running-your-own-station).
+
+But if you want to further tune how your shows play music, you might want to dig into the [Specials and Non-repetition JSON files](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional)).

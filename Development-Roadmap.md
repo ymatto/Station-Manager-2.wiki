@@ -14,7 +14,9 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Offer specials and nonrepetition requirements on a per-show basis
   - Probably with the show definition optionally specifying its own JSON files for each if we want to override the station-level requirements
-- Add `try_show_end` and `try_show_start` requirement options (much like the existing `try_top_of_hour`)
+- More special requirement options
+  - `try_show_end` and `try_show_start` (much like the existing `try_top_of_hour`)
+  - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
 - Consider adding some logging for how often specials play over time
   - Probably on a per-show basis (since different shows have different profiles of ID3 tagging likely)
   - Useful for seeing if you're getting what you want

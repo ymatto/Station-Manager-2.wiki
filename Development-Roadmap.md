@@ -11,6 +11,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 # Roadmap Items
 
 ### Broadcast/play/source options
+
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Offer specials and nonrepetition requirements on a per-show basis
   - Probably with the show definition optionally specifying its own JSON files for each if we want to override the station-level requirements
@@ -35,6 +36,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Interface to YouTube streaming?
 
 ### Telnet server
+
 - Server commands to record notes about currently-playing track
   - move to different playlist, upgrade/downgrade rating, problem with file, etc.
 - Look into the web interface for the server
@@ -46,12 +48,16 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Figure out how to hook an iPhone app or private webpage up to server commands for admin
 
 ### Configuration and logging
+
 - Change format of **showconfig.json** to use an array (of shows) rather than a dictionary, with the show name just an attribute, not a key
 - Implement live config file reloading (with manual command, and ideally file-checking?)
 - Make log formatting more consistent, and clear on the source.
   - Maybe do indenting based on how "deep" the error is coming from?
 
 ### DJ/voice options
+
+- Parse special tags in 'say' strings
+  - Perhaps things like %ct for "current track" or %cs for "current show"
 - Up volume of voices in LS config
   - amplify function, if there's no way to do it at generation level? Maybe make it optionally configurable parameter?
 - Add ability to announce track titles

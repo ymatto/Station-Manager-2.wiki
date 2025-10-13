@@ -93,7 +93,7 @@ Overlapping requirements are fine! For example, maybe you want to target 4 plays
 
 If multiple requirements set `try_top_of_hour` to true, only one may be immediately fulfilled, but others will still tend to play soon after. SM2 will not try to find a single track that matches both requirements at once.
 
-Avoid requirements that can only be met by extremely rare tracks. SM2 randomly scans through potential next tracks, so a rarely-met requirement will result in a lot of scanning to find one. This not only creates undue load, it means that those tracks will probably play more often than you prefer. SM2 will give up if it scans 1000 potential next tracks and none of them match an overdue special requirement.
+Avoid requirements that can only be met by extremely rare tracks. SM2 randomly scans through potential next tracks, so a rarely-met requirement will result in a lot of scanning to find one. This not only creates undue load, it means that those tracks will probably play more often than you prefer. To avoid stream latency problems, by default SM2 will give up if it spends more than 2 seconds scanning potential next tracks without matching an overdue special requirement (this timeout is configurable with the [station's `trackcheck_timeout`](https://github.com/ymatto/Station-Manager-2/wiki/Station,-Show,-and-Schedule-Config-JSON-(Required)#station-config-json)).
 
 
 ## Non-repetition Requirements JSON

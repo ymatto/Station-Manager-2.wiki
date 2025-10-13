@@ -11,7 +11,11 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 | :--- | :---: | :---: | :------------------------
 | showconfig_path         | String | `showconfig.json` | Path to the show config file to use
 | showschedule_path       | String | `showschedule.json` | Path to the show schedule file to use
-| playlists_root         | String | `music/` | Path to folder containing playlist folders to be identified by name for shows
+| playlists_root          | String | `music/` | Path to folder containing playlist folders to be identified by name for shows
+| specials_path           | String | `station_specials.json` | Path to definition of classifications for "special" tracks (if any)
+| specials_reqs_path      | String | `station_specials_reqs.json` | Requirements for playing special tracks (if any)
+| nonrepetition_reqs_path | String | `station_nonrepetition_reqs.json` | Requirements for avoiding repetition of tracks matching metadata criteria
+| trackcheck_timeout      | Number | 2.0 | Timeout (in seconds) for searching for a track that matches specials and non-repetition requirements. Making this too long may create latency problems in broadcast
 | icecast_name            | String | (empty) | Name used in Icecast metadata
 | icecast_description     | String | `A Station Manager 2 netradio station` | Description used in Icecast metadata
 | icecast_genre           | String | (empty) | Genre used in Icecast metadata

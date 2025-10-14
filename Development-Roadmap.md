@@ -13,6 +13,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 ### Broadcast/play/source options
 
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
+- Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
 - Offer specials and nonrepetition requirements on a per-show basis
   - Probably with the show definition optionally specifying its own JSON files for each if we want to override the station-level requirements
 - More special requirement options

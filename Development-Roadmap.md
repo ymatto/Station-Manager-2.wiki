@@ -19,10 +19,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - More special requirement options
   - `try_show_end` and `try_show_start` (much like the existing `try_top_of_hour`)
   - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
-- Consider adding some logging for how often specials play over time
-  - Probably on a per-show basis (since different shows have different profiles of ID3 tagging likely)
-  - Useful for seeing if you're getting what you want
-  - Just keep some internal refs for play counts, and add a terminal command to get a readout
+- Update "continuous" specials play logging to log by show
+  - Probably add a "this_show" option too
 - Check if there are any settings for the randomness applied to playlist playback
 - Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
   - Keep a separate list of specials_req_overdue_states (like current specials_req_priority_states) and if ay of those are set, match against that rather than the regular (low priority) list

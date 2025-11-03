@@ -51,6 +51,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 - Change format of **showconfig.json** to use an array (of shows) rather than a dictionary, with the show name just an attribute, not a key
 - Implement live config file reloading (with manual command, and ideally file-checking?)
+- More controllable log levels, including figuring out how to control ffmpeg etc. logs
 - Make log formatting more consistent, and clear on the source.
   - Maybe do indenting based on how "deep" the error is coming from?
 

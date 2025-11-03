@@ -30,6 +30,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - The "like this" would just be a special type
 - Implement other schedule day types
   - "day-of-year?" for holidays and other special programming?
+- Use crossfade() for smooth track transitions, although this will require reimplementing a lot of track-end handling
 - Add configurable live input using a harbor
 - Look into HLS as an alternative to Icecast
 - Interface to YouTube streaming?

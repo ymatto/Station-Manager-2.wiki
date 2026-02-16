@@ -70,6 +70,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Option to automatically pre-generate static announcements from config rather than live each time?
 
 ### Code and station quality
+- Try docker config making multiple calls to a single container to run multiple programs more efficiently
 - Make sure playlists get reshuffled so that we don’t get the same sequences playing (especially for playlists around 24h long)
 - Use reload_mode="watch" on playlist?
 - Consider replacing a bunch of separate refs about a show with a single show ref with "methods"

@@ -6,7 +6,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 (Nothing yet.)
 
 ### Additions and improvements
-- TBD...
+- reeeeewiiiiiind
 
 # Roadmap Items
 
@@ -37,6 +37,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Telnet server
 
+- More proper API definition
 - Server commands to record notes about currently-playing track
   - move to different playlist, upgrade/downgrade rating, problem with file, etc.
 - Look into the web interface for the server
@@ -44,7 +45,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Make sure there are a sufficient set of telnet commands to enable full external control
   - Allow turning off auto-DJ in config, and document
 - `get_state`
-- reeeeewiiiiiind
 - Figure out how to hook an iPhone app or private webpage up to server commands for admin
 
 ### Configuration and logging

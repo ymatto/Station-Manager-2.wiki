@@ -6,12 +6,14 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 (Nothing yet.)
 
 ### Additions and improvements
-- reeeeewiiiiiind
+- Reeeeewiiiiiind
+- Add specific tracks to the playlist queue
 
 # Roadmap Items
 
 ### Broadcast/play/source options
 
+- Look into writing out the album artwork of the current track to a particular location so, for example, a webserver can grab it
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
 - Offer specials and nonrepetition requirements on a per-show basis

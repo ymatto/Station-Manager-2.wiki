@@ -6,6 +6,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 (Nothing yet.)
 
 ### Additions and improvements
+- Offer specials and nonrepetition requirements on a per-show basis
 - Reeeeewiiiiiind
 - Add specific tracks to the playlist queue
 
@@ -13,8 +14,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Broadcast/play/source options
 
-- Offer specials and nonrepetition requirements on a per-show basis
-  - Probably with the show definition optionally specifying its own JSON files for each if we want to override the station-level requirements
 - More special requirement options
   - `try_show_end` and `try_show_start` (much like the existing `try_top_of_hour`)
   - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often

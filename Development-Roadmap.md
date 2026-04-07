@@ -9,6 +9,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - Offer specials and nonrepetition requirements on a per-show basis
 - Reeeeewiiiiiind
 - Add specific tracks to the playlist queue
+- Update "continuous" specials play logging to log by show
+  - Probably add a "this_show" option too
 
 # Roadmap Items
 
@@ -17,8 +19,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - More special requirement options
   - `try_show_end` and `try_show_start` (much like the existing `try_top_of_hour`)
   - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
-- Update "continuous" specials play logging to log by show
-  - Probably add a "this_show" option too
 - Look into writing out the album artwork of the current track to a particular location so, for example, a webserver can grab it
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark

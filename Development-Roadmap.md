@@ -37,6 +37,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Telnet server
 
+- `get_state` or similar, to just get a big dump of what the control board is doing, possibly to populate a UI
 - More proper API definition
 - Server commands to record notes about currently-playing track
   - move to different playlist, upgrade/downgrade rating, problem with file, etc.
@@ -44,7 +45,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - [https://www.liquidsoap.info/doc-2.3.0/server.html#web-interface]
 - Make sure there are a sufficient set of telnet commands to enable full external control
   - Allow turning off auto-DJ in config, and document
-- `get_state`
 - Figure out how to hook an iPhone app or private webpage up to server commands for admin
 
 ### Configuration and logging
@@ -57,22 +57,22 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### DJ/voice options
 
-- Parse special tags in 'say' strings
-  - Perhaps things like %ct for "current track" or %cs for "current show"
 - Up volume of voices in LS config
   - amplify function, if there's no way to do it at generation level? Maybe make it optionally configurable parameter?
-- Add ability to announce track titles
+- Parse tags in 'say' strings
+  - Perhaps things like %ct for "current track" or %cs for "current show"
+  - Current/next show name, current track, track-1/2/3, time/day of week, etc.
+- Automatically pre-generate static announcements from config rather than live each time?
+  - As long as it doesn't have any of the above string tags
+- Add ability to announce track titles at certain non-hour points
   - Usage options: On request? Summary at the hour? When playing new or 5-star stuff?
 - Maybe auto-announce tracks that are 5-star? (although I'm not sure it's int the metadata)
-- Ability to have station ID include show like "You're listening to the Night Show on Big Radio."
 - Other TTS utilities for TTS_server to call
   - ... there don't seem to be any standards, and options seem very OS-linked...
-- Option to automatically pre-generate static announcements from config rather than live each time?
 
 ### Code and station quality
+- Use reload and reload_mode ("watch"?) options on playlist to hopefully allow automatic updating without restarting stations
 - Try docker config making multiple calls to a single container to run multiple programs more efficiently
-- Make sure playlists get reshuffled so that we don’t get the same sequences playing (especially for playlists around 24h long)
-- Use reload_mode="watch" on playlist?
 - Consider replacing a bunch of separate refs about a show with a single show ref with "methods"
   - LS book page 66
 - Make autoDJ and its showschedule.json modular - station can be run with external logic without it

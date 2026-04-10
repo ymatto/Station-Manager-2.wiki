@@ -57,6 +57,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### DJ/voice options
 
+- When possible (ie. requested with a delay or at trackend) immediately generate TTS audio but only play it at requested time, rather than waiting until requested time to generate and play which incurs an effective delay of the length of the announcement
 - Up volume of voices in LS config
   - amplify function, if there's no way to do it at generation level? Maybe make it optionally configurable parameter?
 - Parse tags in 'say' strings

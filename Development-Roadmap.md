@@ -38,7 +38,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 ### Telnet server
 
 - `get_state` or similar, to just get a big dump of what the control board is doing, possibly to populate a UI
-- More proper API definition
 - Server commands to record notes about currently-playing track
   - move to different playlist, upgrade/downgrade rating, problem with file, etc.
 - Look into the web interface for the server
@@ -70,15 +69,28 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - ... there don't seem to be any standards, and options seem very OS-linked...
 
 ### Code and station quality
+
+- Create crisp modules with proper API definition between them (functions and/or terminal commands)
+  - Make autoDJ and its showschedule.json modular - station can be run with external logic without it
+  - Use %ifdef to make autoDJ optional?
+- Look into automatic level-setting (the LS book claims it's possible?)
+  - Probably to be used with something like RSgain
 - Use reload and reload_mode ("watch"?) options on playlist to hopefully allow automatic updating without restarting stations
 - Try docker config making multiple calls to a single container to run multiple programs more efficiently
 - Consider replacing a bunch of separate refs about a show with a single show ref with "methods"
   - LS book page 66
-- Make autoDJ and its showschedule.json modular - station can be run with external logic without it
-  - Use %ifdef to make autoDJ optional?
 - Some of the regular checking might be simpler using `thread.when`
   - LS book page 76
-- Look into automatic level-setting (the LS book claims it's possible?)
 - Consider some named arguments to functions for clarity, maybe some default values
   - LS book page 57+
 
+# Station Manager 3 Planning
+
+- Database-based playlisting, rather than Liquidsoap playlists
+  - More control of track selection to meet requirements
+  - Ability to add fixed hourly schedules
+  - More control of randomness
+  - Ability to play albums/mixes
+  - No latency issues with check_next
+  - Control logic can move out of Liquidsoap
+- Separate media logic (Liquidsoap) from control logic (Rust? something else?)

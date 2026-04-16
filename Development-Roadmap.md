@@ -62,6 +62,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - As long as it doesn't have any of the above string tags
 - Add `openai.speech` TTS option
   - Probably implement above static announcement improvement first to avoid unnecessary openai API calls
+  - https://developers.openai.com/api/docs/guides/text-to-speech
+  - https://www.openai.fm/
 - Add ability to announce track titles at certain non-hour points
   - Usage options: On request? Summary at the hour? When playing new or 5-star stuff?
 - Maybe auto-announce tracks that are 5-star? (although I'm not sure it's int the metadata)

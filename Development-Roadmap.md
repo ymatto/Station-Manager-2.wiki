@@ -17,9 +17,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 ### Broadcast/play/source options
 
 - More special requirement options
-  - `try_show_end` and `try_show_start` (much like the existing `try_top_of_hour`)
   - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
-- Look into writing out the album artwork of the current track to a particular location so, for example, a webserver can grab it
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
 - Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
@@ -72,6 +70,10 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Code and station quality
 
+- Add a function to do a "fadeout"
+  - Do a playover of some silence that will happen immediately
+  - Going to need an additional smooth_add that fully mixes the main source down
+  - Use that to fix up show changes in the 10-minute case
 - Create crisp modules with proper API definition between them (functions and/or terminal commands)
   - Make autoDJ and its showschedule.json modular - station can be run with external logic without it
   - Use %ifdef to make autoDJ optional?

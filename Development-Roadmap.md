@@ -84,7 +84,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 # Station Manager 3 Planning
 
-- Add http endpoints to allow external control, match telnet commands
+- Add separate private http control endpoints to allow external control, match telnet commands
   - How to protect some endpoints and make others public?
 - Database-based playlisting, rather than Liquidsoap playlists
   - More control of track selection to meet requirements

@@ -60,6 +60,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - Current/next show name, current track, track-1/2/3, time/day of week, etc.
 - Automatically pre-generate static announcements from config rather than live each time?
   - As long as it doesn't have any of the above string tags
+- Add `openai.speech` TTS option
+  - Probably implement above static announcement improvement first to avoid unnecessary openai API calls
 - Add ability to announce track titles at certain non-hour points
   - Usage options: On request? Summary at the hour? When playing new or 5-star stuff?
 - Maybe auto-announce tracks that are 5-star? (although I'm not sure it's int the metadata)

@@ -40,8 +40,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 - `get_state` or similar, to just get a big dump of what the control board is doing, possibly to populate a UI
 - Server commands to record notes about currently-playing track
   - move to different playlist, upgrade/downgrade rating, problem with file, etc.
-- Look into the web interface for the server
-  - [https://www.liquidsoap.info/doc-2.3.0/server.html#web-interface]
 - Make sure there are a sufficient set of telnet commands to enable full external control
   - Allow turning off auto-DJ in config, and document
 - Figure out how to hook an iPhone app or private webpage up to server commands for admin
@@ -86,6 +84,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 # Station Manager 3 Planning
 
+- http interface to station control
+  - interactive.harbor()
 - Database-based playlisting, rather than Liquidsoap playlists
   - More control of track selection to meet requirements
   - Ability to add fixed hourly schedules

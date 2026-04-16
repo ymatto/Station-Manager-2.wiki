@@ -84,8 +84,8 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 # Station Manager 3 Planning
 
-- http interface to station control
-  - interactive.harbor()
+- Add http endpoints to allow external control, match telnet commands
+  - How to protect some endpoints and make others public?
 - Database-based playlisting, rather than Liquidsoap playlists
   - More control of track selection to meet requirements
   - Ability to add fixed hourly schedules

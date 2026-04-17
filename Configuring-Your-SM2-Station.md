@@ -36,9 +36,9 @@ Three JSON configuration files are required by SM2 to run a station:
 
 Three other JSON configuration files are **optional** to set up additional filtering options (omitting them simply disables filtering):
 
-- `station_specials.json` - The **specials** defines special categories that tracks may meet
-- `station_specials_reqs.json` - The **specials requirements** defines requirements for how often special tracks should play
-- `station_nonrepetition_reqs.json` - The **non-repetition requirements** defines rules to avoid repeating similar tracks too often
+- `station_specials.json` - The **specials** defines special categories that tracks may meet. This is specified for the station as a whole.
+- `station_specials_reqs.json` - The **specials requirements** defines requirements for how often special tracks should play. You can specify one of these for the station as a whole, individual shows, or both.
+- `station_nonrepetition_reqs.json` - The **non-repetition requirements** defines rules to avoid repeating similar tracks too often. You can specify one of these for the station as a whole, individual shows, or both.
 
 [More on Specials and Non-repetition Requirements JSON use](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional)).
 

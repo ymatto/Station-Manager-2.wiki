@@ -18,6 +18,8 @@
 
 ### [Using SM2's Telnet Server](https://github.com/ymatto/Station-Manager-2/wiki/Using-SM2's-Telnet-Server)
 
+### [Using SM2's HTTP Endpoints](https://github.com/ymatto/Station-Manager-2/wiki/Using-SM2's-HTTP-Endpoints)
+
 ***
 
 ### [Development Roadmap](https://github.com/ymatto/Station-Manager-2/wiki/Development-Roadmap)

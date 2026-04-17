@@ -31,11 +31,14 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 | tts_server_endpoint    | String | `http:// host.docker.internal:3000 /say` | URL where you have configured the TTS_server script to listen, if a TTS handler has been specified for the voice_type
 | log_path               | String | `logs/StationManager2.log` | Path to general running log from Liquidsoap. If set to empty, no log is written
 | tracklog_path          | String | `logs/recent_tracks.log` | Path to a list of the most recently played tracks. If set to empty, no log is written
+| tracklog_length        | Number | 12 | The number of recent tracks that will be listed in the log and at the `recent` http endpoint
 | currentshow_path       | String | `logs/current_show.log` | Path to a file listing the currently-playing show. If set ot empty, no long is written
 | telnet_server          | Boolean | `false` | If set to `true`, enables a telnet server to send manual commands to the station
 | telnet_server_port     | Number | 1234 | Port where the server listens
 | telnet_server_timeout  | Number | 60 | Seconds that an inactive telnet connection remains alive. Set to a negative number to keep it open indefinitely
 | telnet_server_netmask  | String | `0.0.0.0` | Netmask for allowed telnet server connections
+| http_endpoints         | Boolean | `false` | If set to `true`, enables http endpoints to get various data
+| http_endpoints_port    | Number | 1080 | Port where the endpoints will be accessible
 | announcements_path     | String | `announcements/` | Path to folder containing pre-recorded announcement audio files that may be referenced by filename
 | tts_announcements_path | String | `/tmp/` | Path to folder where the TTS_server script is configured to write out audio files for use
 
@@ -51,13 +54,15 @@ Each show object in turn is defined by this list of keys. Keys with default valu
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
-| playlist_path         | String | **REQUIRED** | Path to this show's folder of music within the `playlist_root` in the station config
-| show_longname         | String | (empty) | Currently only used when writing out a log to the `currentshow_path`
-| show_description      | String | (empty) | Currently not used
-| DJ_voice              | String | (empty) | TTS voice to use for announcements during this show. If empty, the station's `default_voice` will be used
-| signon_announcement   | String | (empty) | Voiceover text to speak when the show begins, or path to audio within the station's `announcements_path`
-| signoff_announcement  | String | (empty) | Voiceover text to speak just before the show ends, or path to audio within the station's `announcements_path`
-| shuffle_mode          | String | `songs` | Method of shuffling songs within the playlist folder (currently only `songs` is supported)
+| playlist_path           | String | **REQUIRED** | Path to this show's folder of music within the `playlist_root` in the station config
+| show_longname           | String | (empty) | Currently only used when writing out a log to the `currentshow_path`
+| show_description        | String | (empty) | Currently not used
+| DJ_voice                | String | (empty) | TTS voice to use for announcements during this show. If empty, the station's `default_voice` will be used
+| signon_announcement     | String | (empty) | Voiceover text to speak when the show begins, or path to audio within the station's `announcements_path`
+| signoff_announcement    | String | (empty) | Voiceover text to speak just before the show ends, or path to audio within the station's `announcements_path`
+| shuffle_mode            | String | `songs` | Method of shuffling songs within the playlist folder (currently only `songs` is supported)
+| specials_reqs_path      | String | (empty) | Optional path to a specials requirements config file. These settings will override any station-level specials requirements for this show
+| nonrepetition_reqs_path | String | (empty) | Optional path to a non-repetition requirements config file. These settings will override any station-level non-repetition requirements for this show
 
 
 ## Show Schedule JSON

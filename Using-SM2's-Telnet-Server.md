@@ -22,6 +22,5 @@ SM2's telnet server also offers **station control board functions** that provide
 The first of these commands is:
 
 - `station.specials` takes one of `this_hour`, `today`, or `continuous`, returning a JSON dump of number of plays of currently defined [specials](https://github.com/ymatto/Station-Manager-2/wiki/Specials-and-Non%E2%80%90repetition-Requirements-JSON-(Optional)#specials-json)
-- 
 
 (More station control board functions are coming...)

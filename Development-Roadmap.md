@@ -6,20 +6,15 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 (Nothing yet.)
 
 ### Additions and improvements
-- Offer specials and nonrepetition requirements on a per-show basis
-- Reeeeewiiiiiind
-- Add specific tracks to the playlist queue
-- Update "continuous" specials play logging to log by show
-  - Probably add a "this_show" option too
+- `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
+- Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
+- Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
 
 # Roadmap Items
 
 ### Broadcast/play/source options
 
 - More special requirement options
-  - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
-- Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
-- Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
 - Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
   - Keep a separate list of specials_req_overdue_states (like current specials_req_priority_states) and if ay of those are set, match against that rather than the regular (low priority) list
 - Actions feature

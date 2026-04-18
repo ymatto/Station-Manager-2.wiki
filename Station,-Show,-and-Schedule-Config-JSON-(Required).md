@@ -39,6 +39,7 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 | telnet_server_netmask  | String | `0.0.0.0` | Netmask for allowed telnet server connections
 | http_endpoints         | Boolean | `false` | If set to `true`, enables http endpoints to get various data
 | http_endpoints_port    | Number | 1080 | Port where the endpoints will be accessible
+| cover_default_path     | String | (empty) | Path to an image file that will be served up on the `cover/` HTTP endpoint when the current track has no cover artwork. Note that if no path or a bad path is specified, the endpoint call will fail
 | announcements_path     | String | `announcements/` | Path to folder containing pre-recorded announcement audio files that may be referenced by filename
 | tts_announcements_path | String | `/tmp/` | Path to folder where the TTS_server script is configured to write out audio files for use
 

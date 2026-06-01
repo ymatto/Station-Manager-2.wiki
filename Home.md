@@ -13,3 +13,5 @@ Ready to give it a try? Start with [Installing SM2](https://github.com/ymatto/St
 * * *
 
 Want a little more background about Station Manager 2? See the [Station Manager homepage ⤴](https://stationmanager.tech).
+
+Want to get under the hood with Station Manager 2's code? See [How SM2 Works](https://github.com/ymatto/Station-Manager-2/wiki/How-Station-Manager-2-Works)

@@ -22,6 +22,8 @@
 
 ***
 
+### [How SM2 Works](https://github.com/ymatto/Station-Manager-2/wiki/How-Station-Manager-2-Works)
+
 ### [Development Roadmap](https://github.com/ymatto/Station-Manager-2/wiki/Development-Roadmap)
 
 ***

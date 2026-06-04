@@ -53,7 +53,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
   - Current/next show name, current track, track-1/2/3, time/day of week, etc.
 - Automatically pre-generate static announcements from config rather than live each time?
   - As long as it doesn't have any of the above string tags
-- Add `openai.speech` TTS option
+- Add `openai.speech` TTS option (or maybe https://elevenlabs.io/)
   - Probably implement above static announcement improvement first to avoid unnecessary openai API calls
   - https://developers.openai.com/api/docs/guides/text-to-speech
   - https://www.openai.fm/

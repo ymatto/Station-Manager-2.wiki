@@ -3,9 +3,10 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 # In Work for Next Release
 
 ### Breaking changes
-(Nothing yet.)
+- Streamlined showconfig format
 
 ### Additions and improvements
+- Expanded HTTP endpoints
 - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark
 - Add configuration option to do station ID announcements right on the hour or (by default) at first track end after hour mark
@@ -39,7 +40,6 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Configuration and logging
 
-- Change format of **showconfig.json** to use an array (of shows) rather than a dictionary, with the show name just an attribute, not a key
 - Implement live config file reloading (with manual command, and ideally file-checking?)
 - More controllable log levels, including figuring out how to control ffmpeg etc. logs
 - Make log formatting more consistent, and clear on the source.

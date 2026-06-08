@@ -30,15 +30,13 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 | default_voice          | String | (empty) | Voice to specify to TTS handler, if the show has not specified one
 | tts_server_endpoint    | String | `http:// host.docker.internal:3000 /say` | URL where you have configured the TTS_server script to listen, if a TTS handler has been specified for the voice_type
 | log_path               | String | `logs/StationManager2.log` | Path to general running log from Liquidsoap. If set to empty, no log is written
-| tracklog_path          | String | `logs/recent_tracks.log` | Path to a list of the most recently played tracks. If set to empty, no log is written
-| tracklog_length        | Number | 12 | The number of recent tracks that will be listed in the log and at the `recent` http endpoint
-| currentshow_path       | String | `logs/current_show.log` | Path to a file listing the currently-playing show. If set ot empty, no long is written
 | telnet_server          | Boolean | `false` | If set to `true`, enables a telnet server to send manual commands to the station
 | telnet_server_port     | Number | 1234 | Port where the server listens
 | telnet_server_timeout  | Number | 60 | Seconds that an inactive telnet connection remains alive. Set to a negative number to keep it open indefinitely
 | telnet_server_netmask  | String | `0.0.0.0` | Netmask for allowed telnet server connections
-| http_endpoints         | Boolean | `false` | If set to `true`, enables http endpoints to get various data
+| http_endpoints         | Boolean | `false` | If set to `true`, enables HTTP endpoints to get various data
 | http_endpoints_port    | Number | 1080 | Port where the endpoints will be accessible
+| recent_tracks_count    | Number | 12 | The number of recent tracks that will be listed in the `recent` HTTP endpoint
 | cover_default_path     | String | (empty) | Path to an image file that will be served up on the `cover/` HTTP endpoint when the current track has no cover artwork. Note that if no path or a bad path is specified, the endpoint call will fail
 | announcements_path     | String | `announcements/` | Path to folder containing pre-recorded announcement audio files that may be referenced by filename
 | tts_announcements_path | String | `/tmp/` | Path to folder where the TTS_server script is configured to write out audio files for use
@@ -47,17 +45,18 @@ The **station config** (`stationconfig.json` by default) is a JSON object with t
 
 ## Show Config JSON
 
-The **show config** (`showconfig.json` by default) is a JSON object containing a list of keys for each show.
+The **show config** (`showconfig.json` by default) is a JSON array containing an object for each show with keys describing the show.
 
-Create an object for each show and name it with the key you will use to refer to each show in the show schedule (for example `Hiphop`).
+Create an object for each show and use the show_name key to hold the string you will refer to each show by in the show schedule (for example `Hiphop`).
 
-Each show object in turn is defined by this list of keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a show.
+Each show object is defined by the following list of keys. Keys with default values may be omitted, but keys that are REQUIRED must be specified in the file to successfully create a show.
 
 | Key | Type | Default | Description
 | :--- | :---: | :---: | :------------------------
+| show_name               | String | **REQUIRED** | Name of the show used to unique refer to it in the stationconfig and elsewhere
 | playlist_path           | String | **REQUIRED** | Path to this show's folder of music within the `playlist_root` in the station config
-| show_longname           | String | (empty) | Currently only used when writing out a log to the `currentshow_path`
-| show_description        | String | (empty) | Currently not used
+| show_longname           | String | (empty) | How the show is referred to publicly, such as in the showstatus http endpoint
+| show_description        | String | (empty) | How the show is described publicly
 | DJ_voice                | String | (empty) | TTS voice to use for announcements during this show. If empty, the station's `default_voice` will be used
 | signon_announcement     | String | (empty) | Voiceover text to speak when the show begins, or path to audio within the station's `announcements_path`
 | signoff_announcement    | String | (empty) | Voiceover text to speak just before the show ends, or path to audio within the station's `announcements_path`

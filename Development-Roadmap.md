@@ -3,7 +3,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 # In Work for Next Release
 
 ### Breaking changes
-- Streamlined showconfig format
+- ...
 
 ### Additions and improvements
 - Expanded HTTP endpoints

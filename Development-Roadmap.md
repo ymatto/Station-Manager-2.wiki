@@ -65,6 +65,9 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Code and station quality
 
+- Smooth shutdown and restart
+  - Should take the general shutdown and handle nicely, as well as offer telnet commands
+  - Include voice announcement when it's happening
 - Add a function to do a "fadeout"
   - Do a playover of some silence that will happen immediately
   - Going to need an additional smooth_add that fully mixes the main source down

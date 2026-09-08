@@ -7,7 +7,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Additions and improvements
 - Webapp volume adjustment for in-browser streaming
-- Webapp screen wake lock switch for iOS
+- Webapp screen wake lock switch for mobile browsers
 - Expanded HTTP endpoints
 - `per_hour_maximum` (much like existing `per_hour_target`) to put a cap on plays of a special, whether in combination with a target or for a particular special you don't want to play too often
 - Add configuration option to prefer to change shows at the end of a track (as current, normally) or always force a show change crisply at the hour mark

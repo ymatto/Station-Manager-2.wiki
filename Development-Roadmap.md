@@ -17,6 +17,7 @@ Below is an unsorted, unfiltered, *mostly-for-my-own-benefit* listing of possibl
 
 ### Broadcast/play/source options
 
+- Update to use improved `smooth_add` [per this](https://github.com/savonet/liquidsoap/pull/5678)
 - More special requirement options
 - Add to specials requirements and optional "priority" bool, high or low so the station can focus on first meeting the really important stuff.
   - Keep a separate list of specials_req_overdue_states (like current specials_req_priority_states) and if ay of those are set, match against that rather than the regular (low priority) list
